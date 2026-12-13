@@ -1,21 +1,33 @@
 # Moztopia Releases
 
-Welcome to the public download hub for Moztopia projects. This repository brings together the public-facing assets attached to releases across our projects.
+Find public versions, release notes, and the right place to download, install, or open a Moztopia product.
 
-**[Explore Moztopia projects](https://moztopia.com/projects)** · **[Browse release downloads](https://github.com/moztopia/releases/releases)**
+**[Release feed](https://github.com/moztopia/releases/releases) · [Moztopia Projects](https://moztopia.com/projects) · [Download help](https://github.com/moztopia/releases/wiki/Downloading-Releases)**
 
-## Start with your project
+> **Availability:** No releases are posted in this hub yet. For projects already available elsewhere, start at Moztopia Projects.
 
-Visit [Moztopia Projects](https://moztopia.com/projects) for product details and access to the same public downloads. If you already know what you need, browse this repository's releases directly.
+## Games
 
-Our [download guide](Downloading-Releases) explains how to choose a release and find its attached assets. Check the selected release and project for compatibility, setup instructions, and usage terms.
+Find playable web versions, store listings, and downloadable builds. A game entry lists which platforms are available for that version.
+
+## Packages
+
+Find libraries, SDKs, and container images. A package entry points to the official registry and gives the exact version to install.
+
+## Products (SaaS)
+
+Find hosted products and their release notes. A product entry links to the live service, with any action customers need to take after an update.
+
+## Tools
+
+Find utilities and command-line apps. A tool entry lists supported platforms, installation options, and the matching documentation.
+
+## How releases are listed
+
+Each entry identifies the **product, version, release date, and channel** (stable or preview), followed by what changed and where to get it. Downloads live under **Assets** when hosted on GitHub. Stores, registries, and hosted apps have their own official links. The release feed is ordered by date; this page is organized by product type.
+
+Select the exact product and version you want rather than relying on the repository-wide Latest label. Follow the product's compatibility notes and license; a public download does not imply a common license across projects.
 
 ## Get help
 
-For product support, follow the help information provided by the relevant [project](https://moztopia.com/projects).
-
-For a broken download link or an asset problem in this hub, [open an issue](https://github.com/moztopia/releases/issues). Include the project name, release, filename, and what went wrong. Share only information suitable for a public report.
-
----
-
-by-dolly
+Use the product's support link for usage questions. For a broken hub link or missing asset, [open a hub issue](https://github.com/moztopia/releases/issues) with the product, version, and link or filename. Leave credentials, personal data, and private logs out of public reports.
