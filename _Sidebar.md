@@ -2,10 +2,15 @@
 
 **Moztopia Releases**
 
-- [Home](Home)
-- [Downloading releases](Downloading-Releases)
-- [Browse downloads](https://github.com/moztopia/releases/releases)
-- [Explore projects](https://moztopia.com/projects)
-- [Report a download problem](https://github.com/moztopia/releases/issues)
+- [Home](https://github.com/moztopia/releases/wiki)
+- [Games](https://github.com/moztopia/releases/wiki#games)
+- [Packages](https://github.com/moztopia/releases/wiki#packages)
+- [Products (SaaS)](https://github.com/moztopia/releases/wiki#products-saas)
+- [Tools](https://github.com/moztopia/releases/wiki#tools)
 
-by-dolly
+**Release help**
+
+- [Release feed](https://github.com/moztopia/releases/releases)
+- [Downloading releases](https://github.com/moztopia/releases/wiki/Downloading-Releases)
+- [Moztopia Projects](https://moztopia.com/projects)
+- [Report a hub problem](https://github.com/moztopia/releases/issues)
