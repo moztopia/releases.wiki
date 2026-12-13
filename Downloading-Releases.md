@@ -1,36 +1,20 @@
-# Downloading releases
+# Getting a Moztopia release
 
-## Find the project and release
+1. Find your product under [Games](https://github.com/moztopia/releases/wiki#games), [Packages](https://github.com/moztopia/releases/wiki#packages), [Products (SaaS)](https://github.com/moztopia/releases/wiki#products-saas), or [Tools](https://github.com/moztopia/releases/wiki#tools). You can also start with the [release feed](https://github.com/moztopia/releases/releases) or the [project catalog](https://moztopia.com/projects).
+2. Check the product name, version, and channel. Choose a stable release for everyday use unless you intend to test a preview. The repository-wide Latest label does not identify the latest version of every product.
+3. Read the release notes for platform requirements, upgrade steps, and known limitations.
 
-Start at [Moztopia Projects](https://moztopia.com/projects) to explore a product and access its public downloads. You can also browse the hub's [GitHub Releases](https://github.com/moztopia/releases/releases) directly.
+## Where to get it
 
-Choose the release for the project you want. This hub serves multiple projects, so check the project name as well as the version. Read the release notes for supported platforms, requirements, changes, and any known limitations.
+| Distribution | What to use |
+| --- | --- |
+| GitHub download | Expand **Assets** on the exact release and choose the file for your OS and CPU. GitHub’s automatic source archives are snapshots of this hub repository. Use the named asset or official product link for the actual release. |
+| App store or web game | Follow the official store or play link in the release notes. |
+| Package or container registry | Use the linked registry and exact published version or image tag. |
+| Hosted product | Open the live service and check its notes for any changes that need your attention. |
 
-## Download an asset
+Follow the product’s license or terms. If checksums or verification instructions are supplied, use them to verify your download.
 
-1. Open the release page.
-2. Expand **Assets** if the file list is collapsed.
-3. Select the attached file that matches your platform or intended use.
-4. Follow the installation or usage instructions supplied with that release or project.
+## If a link or download fails
 
-If a release is marked **Pre-release**, read its notes to understand its intended audience and limitations before choosing it.
-
-## Use the files
-
-Requirements and usage terms vary by project. Follow the license or terms provided for the asset you download. Where a release supplies checksums or verification instructions, use those to check your download.
-
-## Having trouble?
-
-Check the project's page at [moztopia.com/projects](https://moztopia.com/projects) for available downloads and product help.
-
-For a broken link or download problem in this hub, [open an issue](https://github.com/moztopia/releases/issues) and include:
-
-- The project name and release link.
-- The asset filename and your platform, if relevant.
-- What happened, including any public-safe error message.
-
-Keep credentials and personal information out of public reports.
-
----
-
-by-dolly
+[Open a hub issue](https://github.com/moztopia/releases/issues) with the product, version, release link, platform, and asset filename if applicable. Include a public-safe error description, without credentials or private logs. For installation, gameplay, or service errors, use the product’s support link instead.
